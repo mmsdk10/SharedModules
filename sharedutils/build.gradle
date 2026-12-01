@@ -9,7 +9,6 @@ android {
     }
 
     compileSdkVersion project.ext.compileSdkVersion
-    buildToolsVersion project.ext.buildToolsVersion
     testOptions.unitTests.includeAndroidResources = true
 
     compileOptions {
@@ -40,7 +39,7 @@ android {
 
     lintOptions {
         abortOnError true
-        lintConfig rootProject.file('lint.xml')
+        lintConfig = rootProject.file('lint.xml')
     }
 }
 
