@@ -2,9 +2,7 @@ package com.liskovsoft.sharedutils.cronet
 
 import android.content.Context
 import com.liskovsoft.sharedutils.mylogger.Log
-import java.io.File
 import org.chromium.net.CronetEngine
-import org.chromium.net.ExperimentalCronetEngine
 import org.chromium.net.impl.NativeCronetProvider
 
 object CronetManager {
